@@ -9,4 +9,4 @@ only run
 
 #### What process manage my voodoo container ?
 ```voodoo ps```
-to kill your process, note process and kill it in ```docker ps```
+to kill your process, note it and kill it in ```docker ps```
