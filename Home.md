@@ -6,3 +6,7 @@
 only run
 ```sudo service docker.io restart```
 
+
+#### What process manage my voodoo container ?
+```voodoo ps```
+to kill your process, note process and kill it in ```docker ps```
