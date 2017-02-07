@@ -22,8 +22,7 @@ By
 build: .
 ```
 
-
-After adding the DockerFile, run
+Then
 
 ```
 voodoo build
