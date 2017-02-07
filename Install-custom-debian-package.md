@@ -13,6 +13,16 @@ RUN DEBIAN_FRONTEND=noninteractive && \
 USER odoo
 ```
 
+Then you need to replace the following information in your dev.docker-compose.yml and docker-compose.yml
+```
+image: akretion/voodoo:latest
+```
+By 
+```
+build: .
+```
+
+
 After adding the DockerFile, run
 
 ```
