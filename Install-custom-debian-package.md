@@ -12,3 +12,11 @@ RUN DEBIAN_FRONTEND=noninteractive && \
     apt-get clean
 USER odoo
 ```
+
+After adding the DockerFile, run
+
+```
+voodoo build
+```
+
+to build a custom image
